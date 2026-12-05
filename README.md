@@ -29,6 +29,6 @@ Loki, Prometheus), about 800 tests and CI with quality gates.
 ### 🛠️ Tech
 
 `C#` `.NET` `ASP.NET Core` `EF Core` `PostgreSQL` `Redis` `React` `TypeScript` `Docker` `Keycloak`
-`OpenTelemetry` `GitHub Actions` `Python`
+`OpenTelemetry` `GitHub Actions`
 
 📫 [LinkedIn](https://www.linkedin.com/in/robert-andries/)
