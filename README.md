@@ -1,5 +1,6 @@
-
 # Hi, I'm Robert 👋
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-robert--andries-blue)](https://www.linkedin.com/in/robert-andries/)
 
 I'm a Computer Science student specializing in AI, and a full-stack developer working with **.NET** and **React**.
 I like the parts of software that break in production: concurrency, reliable messaging, idempotency and
