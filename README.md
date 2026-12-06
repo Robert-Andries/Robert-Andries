@@ -5,11 +5,11 @@
 </p>
 
 <p align="center">
-  <a href="[[LINKEDIN_URL]](https://www.linkedin.com/in/robert-andries/)">
+  <a href="https://www.linkedin.com/in/robert-andries/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&amp;logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://github.com/Robert-Andries/The-Golden-Table/releases/tag/v1.0.0">
-    <img src="https://img.shields.io/badge/The_Golden_Table-v1.0.0-2EA44F" alt="The Golden Table v1.0.0 release" />
+  <a href="https://github.com/Robert-Andries/The-Golden-Table/releases/tag/v1.1.0">
+    <img src="https://img.shields.io/badge/The_Golden_Table-v1.1.0-2EA44F" alt="The Golden Table v1.1.0 release" />
   </a>
 </p>
 
