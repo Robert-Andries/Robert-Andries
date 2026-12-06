@@ -1,17 +1,38 @@
-# Hi, I'm Robert 👋
+<h2 align="center">Hi, I'm Robert 👋</h2>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-robert--andries-blue)](https://www.linkedin.com/in/robert-andries/)
+<p align="center">
+  <strong>AI student · Full-stack projects with .NET and React</strong>
+</p>
 
-I'm a Computer Science student specializing in AI, and a full-stack developer working with **.NET** and **React**.
-I like the parts of software that break in production: concurrency, reliable messaging, idempotency and
-observability. My projects are built to handle them.
+<p align="center">
+  <a href="[LINKEDIN_URL]">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&amp;logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/Robert-Andries/The-Golden-Table/releases/tag/v1.0.0">
+    <img src="https://img.shields.io/badge/The_Golden_Table-v1.0.0-2EA44F" alt="The Golden Table v1.0.0 release" />
+  </a>
+</p>
+
+I study AI at **[Alexandru Ioan Cuza University](https://www.uaic.ro/)** and build full-stack projects with .NET and React, focusing on the problems that make backends hard: concurrency, idempotency, reliable messaging and observability.
+
+- **Stack:** C#, .NET, React and TypeScript.
+- **At university:** AI, Python, Java and databases.
+
+**Open to internships and junior .NET / full-stack roles.**
 
 ### 🔨 Featured project
 
-**[The Golden Table](https://github.com/Robert-Andries/The-Golden-Table)**: a restaurant ordering app built as a
-modular monolith in .NET 10 with React 19.
-Outbox/Inbox messaging, optimistic concurrency, idempotent APIs, Keycloak auth, OpenTelemetry (Grafana, Tempo,
-Loki, Prometheus), about 800 tests and CI with quality gates.
+**[The Golden Table](https://github.com/Robert-Andries/The-Golden-Table)** is my full-stack restaurant ordering app. Customers browse the menu and place orders; staff manage dishes and orders.
+
+It uses **.NET 10, React 19, TypeScript and PostgreSQL**, with Catalog and Orders modules in a modular monolith.
+
+- **Safe retries on create.** For orders and dishes, the same `Idempotency-Key` and payload return the original result; changing the payload with that key returns `422`.
+- **Conflicting order edits are rejected.** An outdated order version returns `409 Conflict` instead of silently overwriting a newer edit.
+- **Events between modules survive processing failures.** They are saved in the same transaction as the change, retried by background jobs up to a limit, and skipped if already handled (Outbox/Inbox). Messages that exhaust retries are kept with their error.
+- **Pricing rules live in the domain.** The `Dish` aggregate validates the base price and size adjustments together.
+- **Requests are traceable end to end.** One request can be followed from the endpoint down to its SQL queries in Grafana (OpenTelemetry → Tempo), next to Loki logs and Prometheus metrics.
+
+Keycloak permissions are enforced in the API and reflected in the UI.
 
 ### 📈 Earlier projects
 
@@ -22,13 +43,25 @@ Loki, Prometheus), about 800 tests and CI with quality gates.
 
 ### 🧭 Currently
 
-- Learning event-driven architecture, and next building a microservices e-commerce platform on Azure (Service Bus,
-  AKS).
-- Next on the list: the **AZ-204** (Azure Developer Associate) certification.
+**Focus:** study event-driven architecture through a course and console experiments, then build a microservices e-commerce project locally before moving it to Azure.
 
-### 🛠️ Tech
+**Up next:** prepare for **AZ-204** (Azure Developer Associate) certification and study system design.
 
-`C#` `.NET` `ASP.NET Core` `EF Core` `PostgreSQL` `Redis` `React` `TypeScript` `Docker` `Keycloak`
-`OpenTelemetry` `GitHub Actions`
+### 🧪 Project evidence
 
-📫 [LinkedIn](https://www.linkedin.com/in/robert-andries/)
+The Golden Table's **[v1.0.0 release](https://github.com/Robert-Andries/The-Golden-Table/releases/tag/v1.0.0)** was published on **2026-12-05**.
+
+
+The Golden Table has **794 tests**:
+
+- **230** backend unit tests.
+- **223** backend integration tests using Testcontainers with PostgreSQL and Redis.
+- **72** architecture tests, including module boundary checks.
+- **269** frontend tests using Vitest and Testing Library.
+
+Separate backend and frontend pipelines run in [GitHub Actions](https://github.com/Robert-Andries/The-Golden-Table/actions). CI includes SonarQube Cloud quality gates, Snyk and CodeQL, with required checks on `main` and `development`.
+
+
+### 🌍 Find me online
+
+[LinkedIn]([LINKEDIN_URL])
