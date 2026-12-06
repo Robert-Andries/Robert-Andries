@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="[LINKEDIN_URL]">
+  <a href="[[LINKEDIN_URL]](https://www.linkedin.com/in/robert-andries/)">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&amp;logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://github.com/Robert-Andries/The-Golden-Table/releases/tag/v1.0.0">
@@ -49,15 +49,15 @@ Keycloak permissions are enforced in the API and reflected in the UI.
 
 ### 🧪 Project evidence
 
-The Golden Table's **[v1.0.0 release](https://github.com/Robert-Andries/The-Golden-Table/releases/tag/v1.0.0)** was published on **2026-12-05**.
+The Golden Table's **[v1.1.0 release](https://github.com/Robert-Andries/The-Golden-Table/releases/tag/v1.1.0)** was published on **06.12.2026**.
 
 
-The Golden Table has **794 tests**:
+The Golden Table has **812 tests**:
 
 - **230** backend unit tests.
 - **223** backend integration tests using Testcontainers with PostgreSQL and Redis.
 - **72** architecture tests, including module boundary checks.
-- **269** frontend tests using Vitest and Testing Library.
+- **287** frontend tests using Vitest and Testing Library.
 
 Separate backend and frontend pipelines run in [GitHub Actions](https://github.com/Robert-Andries/The-Golden-Table/actions). CI includes SonarQube Cloud quality gates, Snyk and CodeQL, with required checks on `main` and `development`.
 
