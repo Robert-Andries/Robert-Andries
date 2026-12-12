@@ -26,11 +26,14 @@ Open to .NET and full-stack developer roles.
 
 Personal projects, built solo.
 
-- **[The Golden Table](https://github.com/Robert-Andries/The-Golden-Table)**: a restaurant ordering platform. Customers browse the menu, place and track orders; staff manage dishes and move orders through each stage. The menu and orders are separate modules that communicate through events, with role-based access and monitoring across the whole app.<br>
+- **[The Golden Table](https://github.com/Robert-Andries/The-Golden-Table)** · *February 2026 – November 2026*<br>
+  A restaurant ordering platform. Customers browse the menu, place and track orders; staff manage dishes and move orders through each stage. The menu and orders are separate modules that communicate through events, with role-based access and monitoring across the whole app.<br>
   **Stack:** .NET 10, React, TypeScript, Modular Monolith, PostgreSQL, Redis, Keycloak, Docker, OpenTelemetry, Grafana
-- **[Hotel-Management](https://github.com/Robert-Andries/Hotel-Management)**: a hotel booking system. Guests find the cheapest room that fits their stay and book it online; staff manage rooms, guests, check-in and check-out from a desktop app. Two guests booking at the same moment can't get the same room for the same nights.<br>
+- **[Hotel Management](https://github.com/Robert-Andries/Hotel-Management)** · *September 2025 – January 2026*<br>
+  A hotel booking system. Guests find the cheapest room that fits their stay and book it online; staff manage rooms, guests, check-in and check-out from a desktop app. Two guests booking at the same moment can't get the same room for the same nights.<br>
   **Stack:** .NET 9, ASP.NET Core MVC, WPF, SQL Server, Docker, Clean Architecture, DDD
-- **[Quiz](https://github.com/Robert-Andries/Quiz)**: a quiz platform for web and desktop. Each user gets a random set of questions and a result at the end. Both apps share one API, which keeps the correct answers on the server and does the scoring.<br>
+- **[Quiz](https://github.com/Robert-Andries/Quiz)** · *March 2025 – September 2025*<br>
+  A quiz platform for web and desktop. Each user gets a random set of questions and a result at the end. Both apps share one API, which keeps the correct answers on the server and does the scoring.<br>
   **Stack:** .NET 9, ASP.NET Core Web API, MVC, WPF, SQL Server, Docker
 
 ### 🌍 Find me online
